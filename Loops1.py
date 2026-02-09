@@ -16,3 +16,19 @@ elif name == "Osaka":
 
 else:
     print ("Condition is False")
+
+#Checking items in the list
+
+dogs = ["Teddy", 3, "Whisky",4 ]
+print ("Teddy" in dogs)
+print ("Rasky" in dogs)
+# Updating the list 
+dogs[2]= "Cuty"
+print(dogs)
+print(dogs[-2])
+print(dogs[1:3]) #Output is 3,Cuty
+print(dogs[:3])
+print(dogs[1:])
+print(len(dogs))
+dogs.append("Sweetu")
+print(dogs)
